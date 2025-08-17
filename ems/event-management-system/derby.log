@@ -1,0 +1,16 @@
+----------------------------------------------------------------
+Thu Jul 31 06:57:09 IST 2025:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.16.1.1 - (1901046): instance a816c00e-0198-5e17-1bf1-0000010ba860 
+on database directory memory:C:\Users\harsh\Downloads\event-management-system (2)\event-management-system\913862c9-d0b3-4144-974c-40913c546172 with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@531d72ca 
+Loaded from file:/C:/Users/harsh/.m2/repository/org/apache/derby/derby/10.16.1.1/derby-10.16.1.1.jar
+java.vendor=Eclipse Adoptium
+java.runtime.version=17.0.1+12
+user.dir=C:\Users\harsh\Downloads\event-management-system (2)\event-management-system
+os.name=Windows 10
+os.arch=amd64
+os.version=10.0
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
+----------------------------------------------------------------
+Thu Jul 31 07:22:41 IST 2025:
+Shutting down instance a816c00e-0198-5e17-1bf1-0000010ba860 on database directory memory:C:\Users\harsh\Downloads\event-management-system (2)\event-management-system\913862c9-d0b3-4144-974c-40913c546172 with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@531d72ca 
